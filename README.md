@@ -1,6 +1,6 @@
 # k-opt-bayes
 
-K1678 · 贝叶斯调参 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1678 · 贝叶斯调参 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 贝叶斯优化上置信界（UCB = mu + kappa * sigma）采集函数候选推荐器，校验标准差与探索系数非负。
 
@@ -11,7 +11,7 @@ K1678 · 贝叶斯调参 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_bayes;`：
 
 ```sh
-k add kense-labs/k-opt-bayes --version "^0.1.0"
+k add kense-labs/k-opt-bayes --version "^0.1.1"
 k lock
 k audit
 ```
