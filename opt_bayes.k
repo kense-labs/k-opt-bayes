@@ -1,7 +1,7 @@
 namespace opt_bayes;
 
 import std;
-import .internal.core;
+import .internal.opt_bayes_core;
 
 struct BayesPick {
     ok:         bool = false,
@@ -25,7 +25,7 @@ fn suggest_next(means: const f64[:], sigmas: const f64[:], kappa: f64) -> BayesP
     var best_v = 0.0;
     for i in 0..n {
         if sigmas[i] < 0.0 { return BayesPick { ok: false, rc: 2, .. }; }
-        let sc = core::ucb_score(means[i], sigmas[i], kappa);
+        let sc = opt_bayes_core::ucb_score(means[i], sigmas[i], kappa);
         if i == 0 || sc > best_v {
             best_v = sc;
             best_i = i;

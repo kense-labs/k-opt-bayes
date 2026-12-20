@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_bayes_core;
 
 import std;
 
