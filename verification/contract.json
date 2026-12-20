@@ -1,0 +1,8 @@
+{
+  "scope": "贝叶斯优化上置信界（UCB = mu + kappa * sigma）采集函数候选推荐器，校验标准差与探索系数非负。",
+  "domain": "候选数、探索系数 kappa 与不确定度非负性共 24 组状态。",
+  "mutant": [
+    "    if n < 1 || sigmas.len != n || kappa < 0.0 {",
+    "    if n < 1 || sigmas.len != n || kappa <= 0.0 {"
+  ]
+}
