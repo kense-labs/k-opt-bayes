@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `94ceecf6f5dae0ff8d79ff554bff78cd761235fc`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `e6a2a9fbbaa736a83a66d4e0bccb18853b8150d9`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为贝叶斯优化上置信界（UCB = mu + kappa * sigma）采集函数候选推荐器，校验标准差与探索系数非负。
 - [独立判据及枚举](model.k) 生成 6 个观察值，期望为真的有 2 个，为假的有 4 个。
 - 输入边界为候选数、探索系数 kappa 与不确定度非负性共 24 组状态。
