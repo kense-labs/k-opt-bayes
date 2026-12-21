@@ -10,13 +10,13 @@ struct BayesPick {
     best_ucb:   f64  = 0.0,
 }
 
-fn bayes_diagnostic(rc: i64) -> const u8[:] {
+inline fn bayes_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid candidate arrays or negative kappa"; }
     return "negative posterior standard deviation";
 }
 
-fn suggest_next(means: const f64[:], sigmas: const f64[:], kappa: f64) -> BayesPick {
+inline fn suggest_next(means: const f64[:], sigmas: const f64[:], kappa: f64) -> BayesPick {
     let n = means.len;
     if n < 1 || sigmas.len != n || kappa < 0.0 {
         return BayesPick { ok: false, rc: 1, .. };
